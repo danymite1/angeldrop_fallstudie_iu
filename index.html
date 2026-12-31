@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#3454D1" />
+    <title>Angel Drop – Kleiderspenden gezielt senden</title>
+  </head>
+  <body>
+    <header class="site-header sticky-top">
+      <nav class="container site-nav py-3" aria-label="Hauptnavigation">
+        <a class="brand d-inline-flex align-items-center gap-2 text-decoration-none text-primary" href="#start">
+          <img src="/logo.svg" alt="" width="56" height="40" />
+          <span>Angel Drop</span>
+        </a>
+        <button class="site-menu-toggle" type="button" aria-label="Menü öffnen" aria-controls="site-menu" aria-expanded="false"><svg class="bi menu-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-list"></use></svg><svg class="bi close-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-x"></use></svg></button>
+        <div class="site-nav-links" id="site-menu" aria-label="Seitenabschnitte">
+          <a href="#mission">Unsere Mission</a>
+          <a href="#spendenweg">So funktioniert’s</a>
+          <a href="#projekte">Projekte</a>
+          <a href="#mitmachen">Mitmachen</a>
+          <a href="#faq">FAQ</a>
+          <a class="btn btn-primary site-menu-cta" href="#mitmachen">Kleiderspende registrieren</a>
+        </div>
+        <a class="btn btn-primary site-nav-cta" href="#mitmachen">Kleiderspende registrieren</a>
+      </nav>
+    </header>
+    <main id="start">
+      <section class="hero py-5" aria-labelledby="hero-title">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-7">
+              <h1 id="hero-title">Du entscheidest, welches Krisenprojekt deine Kleidung unterstützt.</h1>
+              <p class="lead mt-4">Wähle eine Region und registriere deine Kleiderspende. Deine Spenden-ID hält die Zuordnung fest.</p>
+              <div class="d-flex flex-wrap gap-3 mt-4">
+                <a class="btn btn-primary" href="#mitmachen">Kleiderspende registrieren</a>
+                <a class="btn btn-outline-light" href="#projekte">Projekte entdecken</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="impact-section bg-primary py-3" aria-labelledby="impact-title">
+        <div class="container">
+          <h2 id="impact-title" class="visually-hidden">Das bietet Angel Drop</h2>
+          <ul class="service-list mb-0 list-unstyled">
+            <li><svg class="bi" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-geo-alt"></use></svg><span>Deine Projektwahl</span></li>
+            <li><svg class="bi" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-card-checklist"></use></svg><span>Sortierung nach Bedarf</span></li>
+            <li><svg class="bi" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-receipt"></use></svg><span>ID für jede Spende</span></li>
+          </ul>
+        </div>
+      </section>
+      <section id="mission" class="container py-5" aria-labelledby="mission-title">
+        <div class="row g-3 py-lg-3">
+          <div class="col-lg-12">
+            <h2 id="mission-title" class="mb-0">Was mit deiner Kleidung passiert</h2>
+          </div>
+          <div class="col-lg-9">
+            <p class="lead mb-0">Wir prüfen und sortieren saubere, tragbare Kleidung nach dem Eingang. Geeignete Stücke unterstützen dein gewähltes Projekt. Überschüsse können verwertet werden; ihre Erlöse fließen ebenfalls in dieses Projekt.</p>
+          </div>
+        </div>
+      </section>
+      <section id="spendenweg" class="donation-path py-4" aria-labelledby="path-title">
+        <div class="container">
+          <h2 id="path-title" class="mb-4">So kommt dein Angel Drop ans Ziel</h2>
+          <ol class="path-list list-unstyled mb-0">
+            <li class="path-step"><span class="path-number">01</span><div><h3>Projekt wählen</h3><p>Entscheide, welche Region du unterstützen möchtest.</p></div></li>
+            <li class="path-step"><span class="path-number">02</span><div><h3>Kleidung einordnen</h3><p>Gib die Art der Kleidung an.</p></div></li>
+            <li class="path-step"><span class="path-number">03</span><div><h3>Übergabe festlegen</h3><p>Wähle Abgabe, Abholung oder Paket.</p></div></li>
+            <li class="path-step"><span class="path-number">04</span><div><h3>ID erhalten</h3><p>Dein Beleg hält die Zuordnung fest.</p></div></li>
+          </ol>
+        </div>
+      </section>
+      <section id="projekte" class="container py-5" aria-labelledby="projects-title">
+        <h2 id="projects-title">Drei Projekte. Deine Entscheidung.</h2>
+        <p>Wähle ein Projekt und erfahre, wie deine Kleiderspende hilft.</p>
+        <div class="project-map position-relative mt-4">
+          <img class="img-fluid d-block w-100" src="/world-map.svg" alt="Vereinfachte Weltkarte ohne Ländergrenzen" width="2370" height="1200" loading="lazy" />
+          <a class="map-marker map-marker-ukraine" href="#projekt-ukraine" data-project="projekt-ukraine" data-label="Ukraine" aria-label="Zum Projekt Ukraine"></a>
+          <a class="map-marker map-marker-syrien" href="#projekt-syrien" data-project="projekt-syrien" data-label="Syrien" aria-label="Zum Projekt Syrien"></a>
+          <a class="map-marker map-marker-sudan" href="#projekt-sudan" data-project="projekt-sudan" data-label="Sudan" aria-label="Zum Projekt Sudan"></a>
+        </div>
+        <div class="project-list mt-4" aria-label="Projekte in Krisenregionen">
+          <details id="projekt-ukraine" class="project-card" name="projects">
+            <summary><img class="project-thumbnail" src="/ukraine-winter.jpg" alt="" width="180" height="112" loading="lazy" /><span class="project-summary-text"><h3>Ukraine</h3><span>Wärme im Winter</span></span><span class="disclosure-toggle" aria-hidden="true"><svg class="bi icon-add" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-plus"></use></svg><svg class="bi icon-remove" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-dash"></use></svg></span></summary>
+            <div class="project-card-body">
+              <p>Angriffe auf Wohngebiete und Energieversorgung erschweren den Winter. Besonders Vertriebene und Menschen nahe der Front brauchen warme Kleidung.</p>
+              <p>Wir sortieren passende Winterkleidung für dieses Projekt. Erlöse aus Überschüssen unterstützen ebenfalls die Region.</p>
+              <p class="small mb-1"><a href="https://www.unocha.org/publications/report/ukraine/2026-2027-winter-response-snapshot-october-2026">Zur UN-Lagequelle</a></p>
+              <p class="small project-credit mb-3">Foto: <a href="https://commons.wikimedia.org/wiki/File:Darnytska_Combined_Heat_and_Power_Plant_in_Kyiv_after_Russian_attack_on_2026-02-03_(41).jpg">Ministerium für Gemeindeentwicklung der Ukraine</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (Ausschnitt)</p>
+              <a class="btn btn-outline-primary" href="#mitmachen" data-region="Ukraine">Ukraine auswählen</a>
+            </div>
+          </details>
+          <details id="projekt-syrien" class="project-card" name="projects">
+            <summary><img class="project-thumbnail" src="/syria-recovery.jpg" alt="" width="180" height="112" loading="lazy" /><span class="project-summary-text"><h3>Syrien</h3><span>Kleidung für den Neuanfang</span></span><span class="disclosure-toggle" aria-hidden="true"><svg class="bi icon-add" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-plus"></use></svg><svg class="bi icon-remove" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-dash"></use></svg></span></summary>
+            <div class="project-card-body">
+              <p>Viele Familien kehren zurück, obwohl Wohnungen und wichtige Einrichtungen beschädigt sind. Für den Alltag fehlen grundlegende Dinge.</p>
+              <p>Wir ordnen passende Kinder- und Erwachsenenkleidung diesem Projekt zu. Erlöse aus Überschüssen fließen in dieselbe Region.</p>
+              <p class="small mb-1"><a href="https://www.unocha.org/news/sustain-humanitarian-support-syria-rebuilds-un-deputy-relief-chief-urges-security-council">Zur UN-Lagequelle</a></p>
+              <p class="small project-credit mb-3">Foto: <a href="https://commons.wikimedia.org/wiki/File:Homs,_Syria,_post_war_reality,_herding_sheep_in_destroyed_building,_Linear_feature-verges.jpg">BSBS123, Homs 2020</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> (Ausschnitt)</p>
+              <a class="btn btn-outline-primary" href="#mitmachen" data-region="Syrien">Syrien auswählen</a>
+            </div>
+          </details>
+          <details id="projekt-sudan" class="project-card" name="projects">
+            <summary><img class="project-thumbnail" src="/sudan-displacement.jpg" alt="" width="180" height="112" loading="lazy" /><span class="project-summary-text"><h3>Sudan</h3><span>Kleidung nach der Flucht</span></span><span class="disclosure-toggle" aria-hidden="true"><svg class="bi icon-add" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-plus"></use></svg><svg class="bi icon-remove" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-dash"></use></svg></span></summary>
+            <div class="project-card-body">
+              <p>Der Krieg zwingt weiterhin Familien zur Flucht. Gewalt und beschädigte Infrastruktur erschweren die Versorgung der Vertriebenen.</p>
+              <p>Wir sortieren tragbare Kinder- und Erwachsenenkleidung für dieses Projekt. Erlöse aus Überschüssen unterstützen dieselbe Region.</p>
+              <p class="small mb-1"><a href="https://www.unocha.org/news/sudans-people-cannot-afford-another-year-war-un-deputy-relief-chief-tells-security-council">Zur UN-Lagequelle</a></p>
+              <p class="small project-credit mb-3">Foto: <a href="https://commons.wikimedia.org/wiki/File:Screengrab_of_refugee_camp_from_Number_of_Refugees_Who_Fled_Sudan_for_Chad_Double_in_Week.jpg">Henry Wilkins/VOA, Tschad 2023</a> (gemeinfrei)</p>
+              <a class="btn btn-outline-primary" href="#mitmachen" data-region="Sudan">Sudan auswählen</a>
+            </div>
+          </details>
+        </div>
+      </section>
+      <section id="mitmachen" class="container py-5" aria-labelledby="join-title">
+        <div class="row justify-content-center">
+          <div class="col-lg-9 col-xl-8">
+            <h2 id="join-title">Dein Angel Drop beginnt hier.</h2>
+            <p class="lead mb-4">Wähle ein Projekt, ordne deine Kleiderspende ein und entscheide, wie dein Angel Drop zu uns kommt.</p>
+            <form id="donation-form" novalidate>
+              <div class="form-status bg-primary rounded-4 p-4 p-md-5 mb-4 text-white">
+                <p class="fs-4 fw-light mb-4">Angel Drop Ziel: <span id="selected-region" class="text-white-50" aria-live="polite">noch offen</span></p>
+                <div id="form-progress" hidden>
+                  <div class="d-flex justify-content-between align-items-center gap-3 mb-2">
+                    <span id="form-progress-label" class="small fw-semibold" aria-live="polite"></span>
+                    <span id="form-progress-count" class="small text-white-50"></span>
+                  </div>
+                  <div class="progress" role="progressbar" aria-label="Fortschritt der Registrierung" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                    <div id="form-progress-bar" class="progress-bar"></div>
+                  </div>
+                  <nav aria-label="Formularschritte" class="mt-3">
+                    <ol id="form-step-navigation" class="form-step-navigation list-unstyled d-flex gap-2 mb-0"></ol>
+                  </nav>
+                </div>
+              </div>
+
+              <div class="form-card border p-4 p-md-5">
+                <p id="form-error" class="alert alert-danger" role="alert" hidden></p>
+
+                <fieldset class="form-step border-0 p-0 m-0" data-step="region">
+                  <legend class="fs-3 fw-light mb-2">Wohin soll dein Angel Drop gehen?</legend>
+                  <p class="text-body-secondary mb-4">Wähle eines der drei Projekte. Du kannst die Region später noch ändern.</p>
+                  <div class="row g-3">
+                    <div class="col-sm-4">
+                      <input class="btn-check" type="radio" name="region" id="region-ukraine" value="Ukraine" />
+                      <label class="choice-card d-block h-100" for="region-ukraine"><span class="d-block fs-5">Ukraine</span><span class="small text-body-secondary">Europa</span></label>
+                    </div>
+                    <div class="col-sm-4">
+                      <input class="btn-check" type="radio" name="region" id="region-syrien" value="Syrien" />
+                      <label class="choice-card d-block h-100" for="region-syrien"><span class="d-block fs-5">Syrien</span><span class="small text-body-secondary">Asien</span></label>
+                    </div>
+                    <div class="col-sm-4">
+                      <input class="btn-check" type="radio" name="region" id="region-sudan" value="Sudan" />
+                      <label class="choice-card d-block h-100" for="region-sudan"><span class="d-block fs-5">Sudan</span><span class="small text-body-secondary">Afrika</span></label>
+                    </div>
+                  </div>
+                </fieldset>
+
+                <fieldset class="form-step border-0 p-0 m-0" data-step="clothing">
+                  <legend class="fs-3 fw-light mb-2">Welche Kleidung enthält dein Angel Drop?</legend>
+                  <p class="text-body-secondary mb-4">Eine grobe Einordnung reicht für die Sortierung.</p>
+                  <div class="row g-3">
+                    <div class="col-sm-4">
+                      <input class="btn-check" type="radio" name="clothing" id="clothing-kinder" value="kinder" />
+                      <label class="choice-card d-block h-100" for="clothing-kinder">Kinderkleidung</label>
+                    </div>
+                    <div class="col-sm-4">
+                      <input class="btn-check" type="radio" name="clothing" id="clothing-erwachsene" value="erwachsene" />
+                      <label class="choice-card d-block h-100" for="clothing-erwachsene">Erwachsenenkleidung</label>
+                    </div>
+                    <div class="col-sm-4">
+                      <input class="btn-check" type="radio" name="clothing" id="clothing-beides" value="beides" />
+                      <label class="choice-card d-block h-100" for="clothing-beides">Beides</label>
+                    </div>
+                  </div>
+                  <div id="adult-category" class="mt-4" hidden>
+                    <p class="fw-semibold mb-2">Welche Erwachsenenkleidung ist dabei?</p>
+                    <div class="row g-3">
+                      <div class="col-sm-4">
+                        <input class="btn-check" type="radio" name="adultCategory" id="adult-damen" value="damen" />
+                        <label class="choice-card d-block h-100" for="adult-damen">Damen</label>
+                      </div>
+                      <div class="col-sm-4">
+                        <input class="btn-check" type="radio" name="adultCategory" id="adult-herren" value="herren" />
+                        <label class="choice-card d-block h-100" for="adult-herren">Herren</label>
+                      </div>
+                      <div class="col-sm-4">
+                        <input class="btn-check" type="radio" name="adultCategory" id="adult-gemischt" value="gemischt" />
+                        <label class="choice-card d-block h-100" for="adult-gemischt">Unisex / gemischt</label>
+                      </div>
+                    </div>
+                  </div>
+                  <p class="small text-body-secondary mt-4 mb-0">Bitte sende nur saubere, trockene und tragbare Kleidung.</p>
+                </fieldset>
+
+                <fieldset class="form-step border-0 p-0 m-0" data-step="route">
+                  <legend class="fs-3 fw-light mb-2">Wie kommt dein Angel Drop zu uns?</legend>
+                  <p class="text-body-secondary mb-4">Wähle den Weg, der für dich passt.</p>
+                  <div class="d-grid gap-3">
+                    <div>
+                      <input class="btn-check" type="radio" name="route" id="route-office" value="office" />
+                      <label class="choice-card d-block" for="route-office"><span class="d-block fs-5">In der Geschäftsstelle abgeben</span><span class="small text-body-secondary">Vereinsstraße 10, 04229 Leipzig</span></label>
+                    </div>
+                    <div>
+                      <input class="btn-check" type="radio" name="route" id="route-pickup" value="pickup" />
+                      <label class="choice-card d-block" for="route-pickup"><span class="d-block fs-5">Abholung anfragen</span><span class="small text-body-secondary">Für Abholadressen mit einer Postleitzahl, die mit 04 beginnt</span></label>
+                    </div>
+                    <div>
+                      <input class="btn-check" type="radio" name="route" id="route-parcel" value="parcel" />
+                      <label class="choice-card d-block" for="route-parcel"><span class="d-block fs-5">Als Paket senden</span><span class="small text-body-secondary">Mit Angel-Drop-Etikett und frankiertem Versandlabel</span></label>
+                    </div>
+                  </div>
+                </fieldset>
+
+                <fieldset class="form-step border-0 p-0 m-0" data-step="pickup-address">
+                  <legend class="fs-3 fw-light mb-2">Wo sollen wir deinen Angel Drop abholen?</legend>
+                  <p class="text-body-secondary mb-4">Die Abholadresse muss im PLZ-Bereich 04 liegen.</p>
+                  <label class="form-label" for="pickup-street">Straße und Hausnummer</label>
+                  <input class="form-control form-control-lg" type="text" id="pickup-street" name="pickupStreet" autocomplete="street-address" placeholder="Vereinsstraße 10" />
+                </fieldset>
+
+                <fieldset class="form-step border-0 p-0 m-0" data-step="pickup-location">
+                  <legend class="fs-3 fw-light mb-2">In welchem Ort wohnst du?</legend>
+                  <p class="text-body-secondary mb-4">Eine Abholung ist im Postleitzahlbereich 04 möglich.</p>
+                  <div class="mb-3">
+                    <label class="form-label" for="pickup-postal-code">Postleitzahl</label>
+                    <input class="form-control form-control-lg" type="text" id="pickup-postal-code" name="pickupPostalCode" autocomplete="postal-code" inputmode="numeric" maxlength="5" placeholder="04229" />
+                  </div>
+                  <div>
+                    <label class="form-label" for="pickup-city">Ort</label>
+                    <input class="form-control form-control-lg" type="text" id="pickup-city" name="pickupCity" autocomplete="address-level2" placeholder="Leipzig" />
+                  </div>
+                </fieldset>
+
+                <fieldset class="form-step border-0 p-0 m-0" data-step="pickup-contact">
+                  <legend class="fs-3 fw-light mb-2">Wie erreichen wir dich für die Abholung?</legend>
+                  <p class="text-body-secondary mb-4">Mit deiner Telefonnummer können wir den Abholtermin abstimmen.</p>
+                  <div class="mb-3">
+                    <label class="form-label" for="pickup-name">Dein Name</label>
+                    <input class="form-control form-control-lg" type="text" id="pickup-name" name="pickupName" autocomplete="name" />
+                  </div>
+                  <div>
+                    <label class="form-label" for="pickup-phone">Telefonnummer</label>
+                    <input class="form-control form-control-lg" type="tel" id="pickup-phone" name="pickupPhone" autocomplete="tel" inputmode="tel" placeholder="0341 1234567" />
+                  </div>
+                  <p class="small text-body-secondary mt-3 mb-0">Wir verwenden diese Angaben nur für die Abstimmung deiner Abholung.</p>
+                </fieldset>
+
+                <section class="form-step" data-step="review" aria-labelledby="review-title">
+                  <h3 id="review-title" class="fs-3 fw-light mb-2">Prüfe deinen Angel Drop</h3>
+                  <p class="text-body-secondary mb-4">Stimmen alle Angaben? Mit dem Stift kannst du sie direkt ändern.</p>
+                  <dl id="form-review" class="review-list row gy-2 mb-4"></dl>
+                  <p id="form-next-steps" class="rounded-4 bg-light p-3 mb-4"></p>
+                  <p class="small text-body-secondary mb-0">Deine Angaben bleiben für den Beleg in dieser Browsersitzung gespeichert. <a href="./datenschutz.html">Mehr zum Datenschutz</a>.</p>
+                </section>
+
+                <div id="form-actions" class="d-flex justify-content-between gap-3 mt-4 pt-3 border-top" hidden>
+                  <button id="form-back" class="btn btn-outline-primary form-back-icon" type="button" aria-label="Zum vorherigen Schritt" title="Zurück"><svg class="bi" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-arrow-left"></use></svg></button>
+                  <button id="form-next" class="btn btn-primary ms-auto" type="button">Weiter</button>
+                  <button id="form-submit" class="btn btn-primary ms-auto" type="submit" hidden>Angel Drop registrieren</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+      <section id="faq" class="faq-section bg-light py-5" aria-labelledby="faq-title">
+        <div class="container py-lg-4">
+          <div class="row g-4">
+            <div class="col-lg-4"><h2 id="faq-title" class="display-6">Häufige Fragen</h2><p class="mb-0">Alles Wichtige zu deinem Angel Drop auf einen Blick.</p></div>
+            <div class="col-lg-8">
+              <details class="faq-item"><summary><span>Welche Kleidung kann ich spenden?</span><span class="disclosure-toggle" aria-hidden="true"><svg class="bi icon-add" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-plus"></use></svg><svg class="bi icon-remove" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-dash"></use></svg></span></summary><p>Saubere, trockene und tragbare Kinder- und Erwachsenenkleidung. Im Formular genügt eine grobe Einordnung; du musst nicht jedes Stück einzeln erfassen.</p></details>
+              <details class="faq-item"><summary><span>Kommt jedes Kleidungsstück direkt in meine gewählte Region?</span><span class="disclosure-toggle" aria-hidden="true"><svg class="bi icon-add" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-plus"></use></svg><svg class="bi icon-remove" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-dash"></use></svg></span></summary><p>Nein. Wir sortieren die Kleidung nach dem Eingang. Geeignete Stücke gehen in die gewählte Region, wenn sie zum Bedarf passen. Erlöse aus Überschüssen unterstützen dasselbe Projekt.</p></details>
+              <details class="faq-item"><summary><span>Wie wird mein Paket dem gewählten Projekt zugeordnet?</span><span class="disclosure-toggle" aria-hidden="true"><svg class="bi icon-add" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-plus"></use></svg><svg class="bi icon-remove" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-dash"></use></svg></span></summary><p>Jeder Angel Drop erhält eine Spenden-ID. Beim Paketweg steht sie zusammen mit der Projektregion als Text und QR-Code auf dem Angel-Drop-Etikett. So kann das Paket beim Eingang zugeordnet werden.</p></details>
+              <details class="faq-item"><summary><span>Reicht das Angel-Drop-Etikett für den Paketversand?</span><span class="disclosure-toggle" aria-hidden="true"><svg class="bi icon-add" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-plus"></use></svg><svg class="bi icon-remove" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-dash"></use></svg></span></summary><p>Nein. Das Etikett dient nur der Zuordnung zu deinem Projekt. Für den Transport brauchst du zusätzlich ein frankiertes Versandlabel deines Versanddienstes.</p></details>
+              <details class="faq-item"><summary><span>Kann ich meinen Angel Drop persönlich abgeben?</span><span class="disclosure-toggle" aria-hidden="true"><svg class="bi icon-add" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-plus"></use></svg><svg class="bi icon-remove" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-dash"></use></svg></span></summary><p>Ja. Wähle im Formular „In der Geschäftsstelle abgeben“. Die Geschäftsstelle liegt in der Vereinsstraße 10, 04229 Leipzig. Vor Ort kannst du deinen Angel Drop auch am Tablet registrieren.</p></details>
+              <details class="faq-item"><summary><span>Wann ist eine Abholung möglich?</span><span class="disclosure-toggle" aria-hidden="true"><svg class="bi icon-add" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-plus"></use></svg><svg class="bi icon-remove" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-dash"></use></svg></span></summary><p>Für Abholungen muss deine Postleitzahl mit „04“ beginnen. Gib deine Adresse und Telefonnummer an; den Termin stimmen wir telefonisch mit dir ab.</p></details>
+              <details class="faq-item"><summary><span>Wo finde ich meinen Beleg?</span><span class="disclosure-toggle" aria-hidden="true"><svg class="bi icon-add" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-plus"></use></svg><svg class="bi icon-remove" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="/bootstrap-icons.svg#bi-dash"></use></svg></span></summary><p>Nach der Registrierung öffnet sich die Abschlussseite mit deiner Spenden-ID und allen Angaben. Dort kannst du den Beleg als PDF herunterladen oder auf unterstützten Geräten teilen.</p></details>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer py-5">
+      <div class="container d-flex flex-column flex-md-row justify-content-between gap-4">
+        <div>
+          <a class="brand d-inline-flex align-items-center gap-2 text-decoration-none mb-3" href="#start"><img src="/logo.svg" alt="" width="56" height="40" /><span>Angel Drop</span></a>
+          <address class="mb-0">Angel Drop Deutschland e.V.<br />Vereinsstraße 10 · 04229 Leipzig<br /><a href="mailto:kontakt@angeldrop.de">kontakt@angeldrop.de</a><br /><a href="tel:+493410000000">+49 341 000 000 0</a></address>
+        </div>
+        <nav class="d-flex flex-wrap align-content-start gap-3" aria-label="Footer"><a href="#faq">FAQ</a><a href="./impressum.html">Impressum</a><a href="./datenschutz.html">Datenschutz</a></nav>
+      </div>
+      <div class="container small mt-4">Bildnachweise: <a href="https://www.pexels.com/photo/volunteers-packing-clothes-6995066/">Hero-Foto: Julia M Cameron / Pexels</a>. Die Quellen und Lizenzen der Projektbilder stehen bei den jeweiligen Projekttexten.</div>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
